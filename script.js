@@ -90,6 +90,7 @@ let projects = [
       "A movie discovery website exploring visual design and responsive interfaces.",
     link: "https://movie-discovery-sable.vercel.app/",
     linkText: "View project",
+    linkText: "View project",
   },
   {
     name: "Interactive OS",
