@@ -90,7 +90,6 @@ let projects = [
       "A movie discovery website exploring visual design and responsive interfaces.",
     link: "https://movie-discovery-sable.vercel.app/",
     linkText: "View project",
-    linkText: "View project",
   },
   {
     name: "Interactive OS",
@@ -98,6 +97,7 @@ let projects = [
     description:
       "A browser-based operating system interface experiment with animated transitions.",
     link: "https://opersting-sysytem.vercel.app/",
+    linkText: "View project",
   },
   {
     name: "Palmpay Clone",
